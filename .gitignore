@@ -1,0 +1,13 @@
+# Ambientes Virtuais
+venv/
+env/
+
+# Ficheiros de Configuração Secretos
+.env
+
+# Sessão do Navegador (MUITO IMPORTANTE)
+perfil_chrome/
+
+# Ficheiros de cache do Python
+__pycache__/
+*.pyc
