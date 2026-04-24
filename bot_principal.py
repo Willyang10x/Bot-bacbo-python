@@ -149,7 +149,7 @@ def iniciar_bot():
     caminho_perfil = os.path.join(os.getcwd(), "perfil_chrome")
     options.add_argument(f"--user-data-dir={caminho_perfil}")
     
-    driver = uc.Chrome(options=options)
+    driver = uc.Chrome(options=options, version_main=147)
     driver.get("https://www.betano.bet.br/casino/live/games/bac-bo-ao-vivo/12352/tables/")
     
     try:
